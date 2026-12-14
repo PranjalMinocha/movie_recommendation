@@ -1,4 +1,4 @@
-# Double Feature — Movie Recommendation
+# Movie Recommendation
 
 **[Explore the live demo](https://double-feature-films.vercel.app/)**
 

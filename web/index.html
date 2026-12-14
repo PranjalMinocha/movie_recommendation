@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f4f1e9"><meta name="description" content="Find your next film through shared stories, cast and creative connections. Explore two explainable recommendation algorithms.">
-<title>Double Feature — Find your next film</title>
+<title>Movie Recommendation</title>
 <link rel="stylesheet" href="style.css">
 <script defer src="catalog.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
 </head>
 <body>
-<header><a href="./" class="brand"><span class="brand-icon">▥</span> DOUBLE FEATURE<span class="brand-dot">↗</span></a><nav><button id="about">Behind the recommendations ↗</button><a href="https://github.com/PranjalMinocha/movie_recommendation" target="_blank" rel="noreferrer">GitHub ↗</a></nav></header>
+<header><a href="./" class="brand"><span class="brand-icon">▥</span> MOVIE RECOMMENDATION<span class="brand-dot">↗</span></a><nav><button id="about">Behind the recommendations ↗</button><a href="https://github.com/PranjalMinocha/movie_recommendation" target="_blank" rel="noreferrer">GitHub ↗</a></nav></header>
 <main>
-<section class="hero"><div><p class="eyebrow">FOR THE LOVE OF THE NEXT GREAT FILM</p><h1>Good films deserve<br><em>good company.</em></h1><p class="lede">Start with a film you love.<br>Find its unexpected connections.</p></div><div class="ticket" aria-hidden="true"><span>ADMIT ONE</span><strong>YOUR NEXT<br>OBSESSION</strong><div>STORIES · PEOPLE · CONNECTIONS</div><p>NO ENDLESS SCROLLING REQUIRED</p></div></section>
+<section class="hero"><div><p class="eyebrow">CONTENT-BASED RECOMMENDATION</p><h1>Movie<br><em>Recommendation</em></h1><p class="lede">Select a film and compare recommendations<br>based on its story, cast and creative team.</p></div><div class="ticket" aria-hidden="true"><span>TWO METHODS</span><strong>STORY &amp;<br>METADATA</strong><div>STORIES · PEOPLE · CONNECTIONS</div><p>TF-IDF &amp; COSINE SIMILARITY</p></div></section>
 <section class="picker" aria-label="Choose a film"><div class="search-block"><label for="search">01 / PICK YOUR STARTING POINT</label><div class="search-input"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search a film, director or actor…" autocomplete="off" aria-controls="search-results" aria-expanded="false"><kbd>/</kbd></div><div id="search-results" hidden aria-label="Search results"></div></div><button id="surprise" class="surprise">Surprise me <span>↗</span></button></section>
 <p id="status" role="status" aria-live="polite"></p>
 <section id="selected" class="selected" aria-label="Selected film"></section>
 <section class="recommendation-section" aria-label="Film recommendations">
-<div class="section-heading"><div><p class="eyebrow">02 / FOLLOW A CONNECTION</p><h2>Your next double feature.</h2></div><span id="result-count"></span></div>
+<div class="section-heading"><div><p class="eyebrow">02 / FOLLOW A CONNECTION</p><h2>Recommended movies</h2></div><span id="result-count"></span></div>
 <div class="controls"><div class="mode-switch" role="group" aria-label="Recommendation approach"><button id="story" aria-pressed="true">Similar stories</button><button id="creative" aria-pressed="false">Creative connections</button></div><label class="genre-label">Narrow by genre <select id="genre"><option value="">All genres</option></select></label></div>
 <p id="mode-description" class="mode-description"></p><button id="retry" hidden>Try loading connections again ↻</button><div id="recommendations" class="cards"></div><div id="empty" hidden>No matches in this film’s top recommendations. Try another genre or switch approaches.</div>
 </section>
-<section class="method-note"><span>HUMAN TASTE. A LITTLE MATH.</span><p>No chatbot, no mystery score. These recommendations come from two content-based algorithms, with the connections shown on every card.</p><button id="method">How it works ↗</button></section>
+<section class="method-note"><span>ABOUT THE METHODS</span><p>Compare two content-based algorithms. Each recommendation shows shared plot terms or movie metadata.</p><button id="method">How it works ↗</button></section>
 </main>
-<footer><div>DOUBLE FEATURE <span>·</span> A project by Pranjal Minocha</div><p>Historical catalog · <span id="catalog-count"></span> films · No account needed</p><a href="https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset" target="_blank" rel="noreferrer">Dataset & credits ↗</a></footer>
+<footer><div>MOVIE RECOMMENDATION <span>·</span> A project by Pranjal Minocha</div><p>Historical catalog · <span id="catalog-count"></span> films · No account needed</p><a href="https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset" target="_blank" rel="noreferrer">Dataset & credits ↗</a></footer>
 <dialog id="info"><button id="close-info" class="close">Close ✕</button><p class="eyebrow">BEHIND THE CONNECTIONS</p><h2>Two ways to find<br>your next film.</h2><h3>Similar stories</h3><p>TF-IDF weights words and two-word phrases from plots and taglines. Cosine similarity finds films with overlapping language. The card shows the highest-contributing shared terms.</p><h3>Creative connections</h3><p>A count-vector model compares the top three billed cast members, director, genres and recurring plot keywords. The director is repeated three times to give their influence extra weight. Cards show shared metadata, or explain when there is no direct shared label.</p><h3>A snapshot, not a streaming guide</h3><p>The catalog comes from Rounak Banik’s 2017 <a href="https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset" target="_blank" rel="noreferrer">The Movies Dataset</a>, using the smaller MovieLens-linked subset. Recent releases and streaming availability are not included. Metadata originally comes from TMDB and GroupLens. This project is not endorsed by either.</p><p>Similarity is not a prediction of enjoyment. Recommendations are precomputed from the actual models and run without an API or backend. The title artwork is generated typography, not official movie posters.</p></dialog>
 <noscript>Enable JavaScript to explore the film catalog. No account or backend is required.</noscript>
 </body></html>
