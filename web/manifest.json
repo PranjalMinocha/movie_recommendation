@@ -1,0 +1,12 @@
+{
+  "count": 9082,
+  "recommendationsPerFilm": 12,
+  "dataset": "The Movies Dataset \u2014 Rounak Banik (2017 snapshot)",
+  "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+  "sha256": {
+    "credits.csv": "b968359c8e77aebcb7329608378b3b11cc1834726e157aae934bc89f291458ec",
+    "keywords.csv": "428ef94a80255986ad71fd347855702e772ee776841f1e8923a618aa2d87a668",
+    "links_small.csv": "772cb400f68f03cc61b112a544601d25571b168788dab7dc96f462d93059c49f",
+    "movies_metadata.csv": "37ec322786b136a24604564e55160be75f8937546f11cb1a990076971fa895fd"
+  }
+}
