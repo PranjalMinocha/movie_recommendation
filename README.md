@@ -1,5 +1,7 @@
 # Double Feature — Movie Recommendation
 
+**[Explore the live demo](https://double-feature-films.vercel.app/)**
+
 An interactive browser demo of this project's two content-based movie recommenders. Pick a film, compare **Similar stories** (TF-IDF) with **Creative connections** (cast, director, genres and keywords), and inspect the reasons behind each match.
 
 The prepared catalog contains 9,082 films from a historical dataset. No backend, API key, model server, account, or database is required. Original notebooks are retained.

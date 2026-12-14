@@ -6,7 +6,7 @@ if(!window.MOVIES || !window.FilmEngine){
 }else{
   const movies=window.MOVIES, shardCache=new Map();
   const {search,explanations}=window.FilmEngine;
-  let mode='story', selected=0, currentRows=null, requestNumber=0;
+  let mode='creative', selected=0, currentRows=null, requestNumber=0;
   const popular=movies.map((m,i)=>i).filter(i=>movies[i].votes>=500 && movies[i].rating>=6.5);
   const colors=['#c1b69b','#8b9a95','#c89574','#9a9aaf','#c8ab71','#9ba985'];
   const node=(tag,className,text)=>{const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el;};
